@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Ignore all images (png, jpg, jpeg, gif, webp) in res/drawable folders
+app/src/main/res/drawable*/**/*.png
+app/src/main/res/drawable*/**/*.jpg
+app/src/main/res/drawable*/**/*.jpeg
+app/src/main/res/drawable*/**/*.gif
+app/src/main/res/drawable*/**/*.webp
+
+# Ignore audio files in res/raw
+app/src/main/res/raw/**/*.mp3
+app/src/main/res/raw/**/*.wav
+app/src/main/res/raw/**/*.ogg
+
